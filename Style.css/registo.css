@@ -1,0 +1,625 @@
+/* ========================================
+   IDENTIDADE VISUAL
+======================================== */
+
+:root {
+    --primary: #173b63;
+    --secondary: #397fc1;
+    --dark: #0f233c;
+    --background: #f3f6fa;
+    --white: #ffffff;
+    --text: #1e293b;
+    --muted: #64748b;
+    --border: #e2e8f0;
+    --error: #b91c1c;
+    --success: #15803d;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+html,
+body {
+    width: 100%;
+    min-height: 100%;
+}
+
+body {
+    background: var(--white);
+    color: var(--text);
+}
+
+button,
+input {
+    font: inherit;
+}
+
+a {
+    text-decoration: none;
+}
+
+button {
+    cursor: pointer;
+}
+
+
+/* ========================================
+   CONTAINER PRINCIPAL
+======================================== */
+
+.register-container {
+    display: grid;
+    grid-template-columns: 1.1fr 1fr;
+
+    min-height: 100vh;
+    min-height: 100dvh;
+}
+
+
+/* ========================================
+   BANNER LATERAL
+======================================== */
+
+.register-banner {
+    position: relative;
+
+    background-image:
+        linear-gradient(180deg,
+            rgba(15, 35, 60, 0.35),
+            rgba(15, 35, 60, 0.95)),
+        url("../fonts/home-background.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+
+    padding: 35px 45px;
+
+    color: var(--white);
+}
+
+.banner-content {
+    max-width: 600px;
+    margin-bottom: 30px;
+}
+
+.banner-label {
+    display: inline-block;
+
+    color: #b7d7fa;
+
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+
+    margin-bottom: 20px;
+}
+
+.banner-content h1 {
+    font-size: clamp(32px, 4vw, 48px);
+    font-weight: 700;
+    line-height: 1.15;
+
+    margin-bottom: 15px;
+}
+
+.banner-content p {
+    color: #e2e8f0;
+
+    font-size: 15px;
+    line-height: 1.7;
+
+    max-width: 480px;
+}
+
+.banner-features {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+
+    margin-top: 25px;
+}
+
+.banner-features span {
+    font-size: 14px;
+    color: #f1f5f9;
+}
+
+.banner-footer {
+    color: #cbd5e1;
+
+    font-size: 12px;
+
+    padding-top: 20px;
+
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+
+/* ========================================
+   ÁREA DE REGISTO
+======================================== */
+
+.registe-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: var(--white);
+
+    padding: 20px 40px;
+}
+
+.registo-box {
+    width: 100%;
+    max-width: 480px;
+}
+
+
+/* ========================================
+   LOGÓTIPO
+======================================== */
+
+.welcome {
+    margin-bottom: 10px;
+}
+
+.welcome img {
+    display: block;
+
+    width: 280px;
+    height: 120px;
+
+    max-width: 100%;
+
+    object-fit: contain;
+    object-position: left center;
+}
+
+
+/* ========================================
+   TÍTULOS
+======================================== */
+
+.welcome-label {
+    display: block;
+
+    color: var(--secondary);
+
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+
+    margin-bottom: 8px;
+}
+
+.registo-box h2 {
+    color: var(--primary);
+
+    font-size: 30px;
+    font-weight: 700;
+
+    margin-bottom: 8px;
+}
+
+.register-description {
+    color: var(--muted);
+
+    font-size: 14px;
+    line-height: 1.6;
+
+    margin-bottom: 20px;
+}
+
+
+/* ========================================
+   ORGANIZAÇÃO DOS CAMPOS
+======================================== */
+
+.form-row {
+    display: grid;
+
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 15px;
+}
+
+.input-group {
+    min-width: 0;
+    margin-bottom: 13px;
+}
+
+.input-group label {
+    display: block;
+
+    color: var(--text);
+
+    font-size: 12px;
+    font-weight: 600;
+
+    margin-bottom: 6px;
+}
+
+
+/* ========================================
+   INPUTS
+======================================== */
+
+.input-group input {
+    width: 100%;
+    min-width: 0;
+    min-height: 44px;
+
+    padding: 10px 12px;
+
+    background: #f8fafc;
+    color: var(--text);
+
+    border: 1px solid var(--border);
+    border-radius: 9px;
+
+    outline: none;
+
+    font-size: 14px;
+
+    transition: 0.2s ease;
+}
+
+.input-group input::placeholder {
+    color: var(--muted);
+}
+
+.input-group input:focus {
+    background: var(--white);
+
+    border-color: var(--secondary);
+
+    box-shadow:
+        0 0 0 3px rgba(57, 127, 193, 0.12);
+}
+
+
+/* ========================================
+   INFORMAÇÃO DA PALAVRA-PASSE
+======================================== */
+
+.password-info {
+    color: var(--muted);
+
+    font-size: 11px;
+    line-height: 1.6;
+
+    margin-bottom: 15px;
+}
+
+
+/* ========================================
+   TERMOS E CONDIÇÕES
+======================================== */
+
+.terms {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    color: var(--muted);
+
+    font-size: 13px;
+
+    margin-bottom: 18px;
+
+    cursor: pointer;
+}
+
+.terms input {
+    width: 17px;
+    height: 17px;
+
+    flex-shrink: 0;
+
+    accent-color: var(--primary);
+    cursor: pointer;
+}
+
+
+/* ========================================
+   BOTÃO DE REGISTO
+======================================== */
+
+.register-btn {
+    width: 100%;
+    min-height: 46px;
+
+    padding: 12px;
+
+    background: var(--primary);
+    color: var(--white);
+
+    border: none;
+    border-radius: 9px;
+
+    font-size: 15px;
+    font-weight: 600;
+
+    transition: 0.2s ease;
+}
+
+.register-btn:hover {
+    background: var(--dark);
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 6px 15px rgba(23, 59, 99, 0.18);
+}
+
+
+/* ========================================
+   MENSAGENS DE ERRO E SUCESSO
+======================================== */
+
+.erro {
+    background: #fef2f2;
+    color: var(--error);
+
+    border: 1px solid #fecaca;
+    border-radius: 8px;
+
+    padding: 12px;
+    margin-bottom: 15px;
+
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.sucesso {
+    background: #f0fdf4;
+    color: var(--success);
+
+    border: 1px solid #bbf7d0;
+    border-radius: 8px;
+
+    padding: 12px;
+    margin-top: 15px;
+
+    font-size: 13px;
+    text-align: center;
+    font-weight: 600;
+}
+
+/* ESCONDER MENSAGENS VAZIAS */
+
+.erro:empty,
+.sucesso:empty {
+    display: none;
+}
+
+
+/* ========================================
+   LINK PARA LOGIN
+======================================== */
+
+.login-link {
+    margin-top: 18px;
+    text-align: center;
+}
+
+.login-link p {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.login-link a {
+    color: var(--primary);
+    font-weight: 700;
+
+    margin-left: 4px;
+}
+
+.login-link a:hover {
+    color: var(--secondary);
+    text-decoration: underline;
+}
+
+
+/* ========================================
+   RODAPÉ
+======================================== */
+
+.register-footer {
+    margin-top: 20px;
+    padding-top: 12px;
+
+    border-top: 1px solid var(--border);
+
+    text-align: center;
+}
+
+.register-footer p {
+    color: var(--muted);
+
+    font-size: 11px;
+    line-height: 1.8;
+}
+
+
+/* ========================================
+   ACESSIBILIDADE
+======================================== */
+
+button:focus-visible,
+a:focus-visible,
+input[type="checkbox"]:focus-visible {
+    outline: 3px solid var(--secondary);
+    outline-offset: 3px;
+}
+
+
+/* ========================================
+   TABLETS
+======================================== */
+
+@media (max-width: 1024px) {
+
+    .register-banner {
+        padding: 30px;
+    }
+
+    .registe-content {
+        padding: 20px 25px;
+    }
+
+    .form-row {
+        gap: 10px;
+    }
+
+    .banner-content h1 {
+        font-size: 36px;
+    }
+
+}
+
+
+/* ========================================
+   ECRÃS COM MENOR ALTURA
+======================================== */
+
+@media (min-width: 769px) and (max-height: 750px) {
+
+    .registe-content {
+        padding: 12px 30px;
+    }
+
+    .welcome {
+        margin-bottom: 8px;
+    }
+
+    .welcome img {
+        height: 250px;
+        height: 95px;
+    }
+
+    .registo-box h2 {
+        font-size: 26px;
+    }
+
+    .register-description {
+        margin-bottom: 12px;
+    }
+
+    .input-group {
+        margin-bottom: 10px;
+    }
+
+    .input-group input {
+        min-height: 40px;
+        padding: 8px 12px;
+    }
+
+    .password-info {
+        margin-bottom: 10px;
+    }
+
+    .terms {
+        margin-bottom: 12px;
+    }
+
+    .login-link {
+        margin-top: 12px;
+    }
+
+    .register-footer {
+        margin-top: 12px;
+        padding-top: 8px;
+    }
+
+}
+
+
+/* ========================================
+   TELEMÓVEIS E TABLETS PEQUENOS
+======================================== */
+
+@media (max-width: 768px) {
+
+    .register-container {
+        grid-template-columns: 1fr;
+    }
+
+    .register-banner {
+        display: none;
+    }
+
+    .registe-content {
+        min-height: 100vh;
+        min-height: 100dvh;
+
+        background: var(--background);
+
+        padding: 20px;
+    }
+
+    .registo-box {
+        background: var(--white);
+
+        padding: 25px;
+
+        border: 1px solid var(--border);
+        border-radius: 20px;
+
+        box-shadow:
+            0 10px 30px rgba(15, 35, 60, 0.08);
+    }
+
+}
+
+
+/* ========================================
+   TELEMÓVEIS PEQUENOS
+======================================== */
+
+@media (max-width: 480px) {
+
+    .registe-content {
+        padding: 15px;
+    }
+
+    .registo-box {
+        padding: 20px;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .registo-box h2 {
+        font-size: 26px;
+    }
+
+    .welcome img {
+        width: 140px;
+        height: 55px;
+    }
+
+}
+
+
+/* REDUZIR ANIMAÇÕES */
+
+@media (prefers-reduced-motion: reduce) {
+
+    * {
+        transition: none !important;
+        animation: none !important;
+    }
+
+}

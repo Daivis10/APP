@@ -1,0 +1,653 @@
+/* ========================================
+   VARIÁVEIS E CONFIGURAÇÕES
+======================================== */
+
+:root {
+    --primary: #173b63;
+    --secondary: #397fc1;
+    --dark: #0f233c;
+    --background: #f3f6fa;
+    --white: #ffffff;
+    --text: #1e293b;
+    --muted: #64748b;
+    --border: #e2e8f0;
+    --radius: 16px;
+    --shadow: 0 5px 25px rgba(15, 35, 60, 0.08);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+    background: var(--background);
+    color: var(--text);
+    min-height: 100vh;
+}
+
+button,
+input,
+select {
+    font: inherit;
+}
+
+button,
+a {
+    -webkit-tap-highlight-color: transparent;
+}
+
+button {
+    cursor: pointer;
+}
+
+a {
+    text-decoration: none;
+}
+
+button:focus-visible,
+a:focus-visible {
+    outline: 3px solid #80b5ed;
+    outline-offset: 4px;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+
+/* ========================================
+   CABEÇALHO
+======================================== */
+
+.hair {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+
+    padding: 14px 5%;
+
+    background: var(--white);
+    border-bottom: 1px solid var(--border);
+    box-shadow: var(--shadow);
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+}
+
+.brand img {
+    width: 140px;
+    height: 55px;
+    object-fit: contain;
+
+    transform: scale(1.5);
+    transform-origin: left center;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.nav-link {
+    color: var(--muted);
+    font-size: 15px;
+    font-weight: 600;
+    transition: color 0.2s ease;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: var(--primary);
+}
+
+.nav-link.active {
+    border-bottom: 2px solid var(--secondary);
+    padding-bottom: 6px;
+}
+
+.right {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+#userName {
+    color: var(--primary);
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.Logout {
+    background: var(--primary);
+    color: var(--white);
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: background 0.2s ease;
+}
+
+.Logout:hover {
+    background: var(--secondary);
+}
+
+
+/* ========================================
+   CONTEÚDO PRINCIPAL
+======================================== */
+
+.content-div {
+    display: flex;
+    align-items: flex-start;
+    gap: 25px;
+
+    width: 100%;
+    max-width: 1600px;
+
+    margin: 0 auto;
+    padding: 30px 5%;
+}
+
+.therest {
+    flex: 1;
+    min-width: 0;
+
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+
+/* ========================================
+   BANNER PRINCIPAL
+======================================== */
+
+.divimagem {
+    position: relative;
+
+    background-image:
+        linear-gradient(
+            90deg,
+            rgba(15, 35, 60, 0.95),
+            rgba(15, 35, 60, 0.55),
+            rgba(15, 35, 60, 0.15)
+        ),
+        url("../fonts/home-background.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    min-height: 520px;
+    padding: 60px 6%;
+
+    display: flex;
+    align-items: center;
+
+    border-radius: 22px;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+}
+
+.hero-content {
+    width: 100%;
+    max-width: 650px;
+}
+
+.hero-label {
+    display: inline-block;
+    color: #b7d7fa;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.divimagem h1 {
+    font-size: clamp(32px, 4vw, 58px);
+    line-height: 1.15;
+    font-weight: 700;
+    color: var(--white);
+    margin-bottom: 22px;
+}
+
+.divimagem p {
+    color: #e2e8f0;
+    font-size: 17px;
+    line-height: 1.8;
+    max-width: 500px;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.btn-primary,
+.btn-outline {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 14px 24px;
+    min-height: 48px;
+
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 600;
+
+    transition: 0.2s ease;
+}
+
+.btn-primary {
+    background: var(--secondary);
+    border: 1px solid var(--secondary);
+    color: var(--white);
+}
+
+.btn-primary:hover {
+    background: var(--primary);
+    border-color: var(--primary);
+    transform: translateY(-2px);
+}
+
+.btn-outline {
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid var(--white);
+    color: var(--white);
+}
+
+.btn-outline:hover {
+    background: var(--white);
+    color: var(--primary);
+    transform: translateY(-2px);
+}
+
+
+/* ========================================
+   FORMULÁRIO DE APARTAMENTOS
+======================================== */
+
+.menu {
+    width: 340px;
+    flex-shrink: 0;
+
+    background: var(--white);
+    padding: 25px;
+
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+
+.menu.hidden {
+    display: none;
+}
+
+.menu h2 {
+    color: var(--primary);
+    font-size: 21px;
+    margin-bottom: 8px;
+}
+
+.form-description {
+    font-size: 14px;
+    color: var(--muted);
+    margin-bottom: 25px;
+}
+
+.menu label {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--text);
+    margin-bottom: 7px;
+}
+
+.menu input,
+.menu select {
+    width: 100%;
+    min-height: 44px;
+
+    padding: 12px;
+    margin-bottom: 16px;
+
+    background: #f8fafc;
+    color: var(--text);
+
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    outline: none;
+
+    font-size: 14px;
+    transition: 0.2s ease;
+}
+
+.menu input:focus,
+.menu select:focus {
+    border-color: var(--secondary);
+    background: var(--white);
+    box-shadow: 0 0 0 3px rgba(57, 127, 193, 0.12);
+}
+
+.menu input::placeholder {
+    color: #8795a7;
+}
+
+.menu .checkbox-label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.menu input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    min-height: 0;
+    margin: 0;
+    accent-color: var(--primary);
+}
+
+.menu button {
+    width: 100%;
+    padding: 14px;
+
+    background: var(--primary);
+    color: var(--white);
+
+    border: none;
+    border-radius: 10px;
+
+    font-weight: 600;
+    transition: 0.2s ease;
+}
+
+.menu button:hover {
+    background: var(--secondary);
+}
+
+
+/* ========================================
+   ÁREA DE FAVORITOS
+======================================== */
+
+.addroom {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    padding: 30px;
+}
+
+.section-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.section-label {
+    color: var(--secondary);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.section-header h2 {
+    color: var(--primary);
+    font-size: 25px;
+    margin: 8px 0;
+}
+
+.section-header p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.addroom button {
+    background: var(--primary);
+    color: var(--white);
+
+    padding: 12px 20px;
+
+    border: none;
+    border-radius: 9px;
+
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.2s ease;
+}
+
+.addroom button:hover {
+    background: var(--secondary);
+    transform: translateY(-2px);
+}
+
+
+/* ========================================
+   TABELA DE FAVORITOS
+======================================== */
+
+#tabelaLikes {
+    margin-top: 25px;
+    width: 100%;
+    overflow-x: auto;
+}
+
+#tabelaLikes:empty {
+    margin-top: 0;
+}
+
+#tabelaLikes table {
+    width: 100%;
+    min-width: 550px;
+
+    border-collapse: collapse;
+    background: var(--white);
+
+    border: 1px solid var(--border);
+}
+
+#tabelaLikes th {
+    background: var(--primary);
+    color: var(--white);
+
+    padding: 16px;
+    text-align: left;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+#tabelaLikes td {
+    padding: 16px;
+    color: var(--text);
+    font-size: 14px;
+    border-bottom: 1px solid var(--border);
+}
+
+#tabelaLikes tbody tr:nth-child(even) {
+    background: #f8fafc;
+}
+
+#tabelaLikes tbody tr:hover {
+    background: #edf4fc;
+}
+
+
+/* ========================================
+   RODAPÉ
+======================================== */
+
+.footer {
+    padding: 30px 20px;
+    margin-top: 25px;
+
+    text-align: center;
+    color: var(--muted);
+
+    border-top: 1px solid var(--border);
+}
+
+.footer p {
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+
+/* ========================================
+   TABLETS
+======================================== */
+
+@media (max-width: 1024px) {
+
+    .hair {
+        gap: 15px;
+        padding: 12px 4%;
+    }
+
+    .nav-links,
+    .right {
+        gap: 15px;
+    }
+
+    .content-div {
+        flex-direction: column;
+        padding: 25px 4%;
+    }
+
+    .menu,
+    .therest {
+        width: 100%;
+    }
+
+    .divimagem {
+        min-height: 450px;
+        padding: 45px;
+    }
+
+}
+
+
+/* ========================================
+   TELEMÓVEIS
+======================================== */
+
+@media (max-width: 600px) {
+
+    .hair {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .brand img {
+        width: 115px;
+        height: 45px;
+    }
+
+    .nav-links {
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .right {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        padding-top: 10px;
+        border-top: 1px solid var(--border);
+    }
+
+    .content-div {
+        padding: 15px;
+        gap: 20px;
+    }
+
+    .therest {
+        gap: 20px;
+    }
+
+    .divimagem {
+        min-height: 450px;
+        padding: 25px;
+
+        border-radius: 14px;
+
+        background-position: 65% center;
+    }
+
+    .hero-label {
+        font-size: 10px;
+        letter-spacing: 1px;
+    }
+
+    .divimagem h1 {
+        font-size: 32px;
+    }
+
+    .divimagem p {
+        font-size: 14px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .btn-primary,
+    .btn-outline {
+        width: 100%;
+    }
+
+    .menu {
+        padding: 20px;
+    }
+
+    .addroom {
+        padding: 20px;
+    }
+
+    .section-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .section-header h2 {
+        font-size: 22px;
+    }
+
+    .section-header button {
+        width: 100%;
+    }
+
+    .footer {
+        padding: 20px 15px;
+    }
+
+}
+
+
+/* REDUZIR ANIMAÇÕES POR ACESSIBILIDADE */
+
+@media (prefers-reduced-motion: reduce) {
+
+    * {
+        transition: none !important;
+        animation: none !important;
+    }
+
+}

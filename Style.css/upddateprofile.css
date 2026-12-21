@@ -1,0 +1,769 @@
+/* ========================================
+   IDENTIDADE VISUAL
+======================================== */
+
+:root {
+    --primary: #173b63;
+    --secondary: #397fc1;
+    --dark: #0f233c;
+    --background: #f3f6fa;
+    --white: #ffffff;
+    --text: #1e293b;
+    --muted: #64748b;
+    --border: #e2e8f0;
+    --danger: #b91c1c;
+    --success: #15803d;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+    background: var(--background);
+    color: var(--text);
+
+    min-height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+}
+
+a {
+    text-decoration: none;
+}
+
+button,
+input {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+
+/* ========================================
+   NAVBAR
+======================================== */
+
+.hair {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 25px;
+
+    padding: 12px 5%;
+
+    background: var(--white);
+    border-bottom: 1px solid var(--border);
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.brand img {
+    display: block;
+
+    width: 145px;
+    height: 55px;
+
+    object-fit: contain;
+
+    transform: scale(1.5);
+    transform-origin: left center;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.nav-links a {
+    color: var(--muted);
+
+    font-size: 14px;
+    font-weight: 600;
+
+    transition: 0.2s ease;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: var(--secondary);
+}
+
+.hair .Logout {
+    background: var(--primary);
+    color: var(--white);
+
+    padding: 11px 22px;
+
+    border: none;
+    border-radius: 9px;
+
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.hair .Logout:hover {
+    background: var(--dark);
+}
+
+
+/* ========================================
+   CONTEÚDO PRINCIPAL
+======================================== */
+
+.content-div {
+    width: 100%;
+    max-width: 1150px;
+
+    margin: 0 auto;
+    padding: 30px 25px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+
+    flex: 1;
+}
+
+.page-label {
+    display: block;
+
+    color: var(--secondary);
+
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+
+    margin-bottom: 8px;
+}
+
+.page-heading h1 {
+    color: var(--primary);
+
+    font-size: 32px;
+
+    margin-bottom: 8px;
+}
+
+.page-heading p {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+
+/* ========================================
+   PERFIL
+======================================== */
+
+.divProfile {
+    width: 100%;
+}
+
+.profile-layout {
+    display: grid;
+
+    grid-template-columns: 280px minmax(0, 1fr);
+
+    gap: 22px;
+}
+
+.profile-summary,
+.profile-details {
+    background: var(--white);
+
+    border: 1px solid var(--border);
+    border-radius: 16px;
+
+    padding: 25px;
+
+    box-shadow: 0 4px 15px rgba(15, 35, 60, 0.04);
+}
+
+
+/* CARTÃO DO UTILIZADOR */
+
+.profile-summary {
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+}
+
+.profile-avatar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 90px;
+    height: 90px;
+
+    background: #eaf2fc;
+    color: var(--primary);
+
+    border-radius: 50%;
+
+    font-size: 30px;
+    font-weight: 700;
+
+    margin-bottom: 18px;
+}
+
+.profile-summary h2 {
+    color: var(--primary);
+
+    font-size: 20px;
+    overflow-wrap: anywhere;
+
+    margin-bottom: 8px;
+}
+
+.profile-summary p {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+
+/* INFORMAÇÕES PESSOAIS */
+
+.section-heading {
+    margin-bottom: 20px;
+}
+
+.section-heading h2 {
+    color: var(--primary);
+
+    font-size: 21px;
+
+    margin-bottom: 6px;
+}
+
+.section-heading p {
+    color: var(--muted);
+
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.details-grid {
+    display: grid;
+
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 22px;
+
+    padding: 20px 0;
+
+    border-top: 1px solid var(--border);
+}
+
+.detail-item {
+    min-width: 0;
+}
+
+.detail-item span {
+    display: block;
+
+    color: var(--muted);
+
+    font-size: 12px;
+
+    margin-bottom: 7px;
+}
+
+.detail-item p {
+    color: var(--text);
+
+    font-size: 15px;
+    font-weight: 600;
+
+    overflow-wrap: anywhere;
+}
+
+.profile-actions {
+    display: flex;
+    justify-content: flex-end;
+
+    padding-top: 15px;
+
+    border-top: 1px solid var(--border);
+}
+
+
+/* ========================================
+   BOTÕES
+======================================== */
+
+.btn-primary,
+.btn-secondary,
+.btn-danger,
+.btn-danger-solid {
+    padding: 11px 18px;
+
+    border-radius: 9px;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    transition: 0.2s ease;
+}
+
+.btn-primary {
+    background: var(--primary);
+    color: var(--white);
+
+    border: 1px solid var(--primary);
+}
+
+.btn-primary:hover {
+    background: var(--dark);
+}
+
+.btn-secondary {
+    background: var(--white);
+    color: var(--muted);
+
+    border: 1px solid var(--border);
+}
+
+.btn-secondary:hover {
+    background: var(--background);
+    color: var(--primary);
+}
+
+.btn-danger {
+    background: var(--white);
+    color: var(--danger);
+
+    border: 1px solid var(--danger);
+
+    flex-shrink: 0;
+}
+
+.btn-danger:hover {
+    background: #fef2f2;
+}
+
+.btn-danger-solid {
+    background: var(--danger);
+    color: var(--white);
+
+    border: 1px solid var(--danger);
+}
+
+.btn-danger-solid:hover {
+    background: #991b1b;
+}
+
+
+/* ========================================
+   EDITAR PERFIL
+======================================== */
+
+.divUpdateprofile {
+    background: var(--white);
+
+    border: 1px solid var(--border);
+    border-radius: 16px;
+
+    padding: 28px;
+}
+
+.update-box {
+    width: 100%;
+}
+
+.form-grid {
+    display: grid;
+
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 18px;
+}
+
+.input-group {
+    min-width: 0;
+
+    margin-bottom: 18px;
+}
+
+.input-group label {
+    display: block;
+
+    color: var(--text);
+
+    font-size: 13px;
+    font-weight: 600;
+
+    margin-bottom: 8px;
+}
+
+.input-group input {
+    width: 100%;
+    min-width: 0;
+    min-height: 45px;
+
+    padding: 11px 14px;
+
+    background: #f8fafc;
+    color: var(--text);
+
+    border: 1px solid var(--border);
+    border-radius: 9px;
+
+    outline: none;
+
+    font-size: 14px;
+
+    transition: 0.2s ease;
+}
+
+.input-group input:focus {
+    background: var(--white);
+
+    border-color: var(--secondary);
+
+    box-shadow: 0 0 0 3px rgba(57, 127, 193, 0.12);
+}
+
+.password-section {
+    margin: 5px 0 20px;
+    padding-top: 20px;
+
+    border-top: 1px solid var(--border);
+}
+
+.password-section h3 {
+    color: var(--primary);
+
+    font-size: 16px;
+
+    margin-bottom: 8px;
+}
+
+.password-section>p {
+    color: var(--muted);
+
+    font-size: 13px;
+
+    margin-bottom: 18px;
+}
+
+.password-section .password-info {
+    font-size: 12px;
+
+    margin-bottom: 0;
+}
+
+.form-actions {
+    display: flex;
+    justify-content: flex-end;
+
+    gap: 12px;
+
+    padding-top: 15px;
+
+    border-top: 1px solid var(--border);
+}
+
+
+/* ========================================
+   SEGURANÇA
+======================================== */
+
+.security-section {
+    background: var(--white);
+
+    border: 1px solid var(--border);
+    border-radius: 16px;
+
+    padding: 25px;
+
+    box-shadow: 0 4px 15px rgba(15, 35, 60, 0.04);
+}
+
+.danger-zone {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 25px;
+
+    padding: 20px;
+
+    background: #fffafa;
+
+    border: 1px solid #fecaca;
+    border-radius: 12px;
+}
+
+.danger-info h3 {
+    color: var(--danger);
+
+    font-size: 15px;
+
+    margin-bottom: 7px;
+}
+
+.danger-info p {
+    color: var(--muted);
+
+    font-size: 13px;
+    line-height: 1.7;
+
+    max-width: 600px;
+}
+
+
+/* ========================================
+   MODAL ELIMINAR CONTA
+======================================== */
+
+.delete-modal {
+    width: min(460px, calc(100% - 30px));
+
+    max-height: 90vh;
+
+    margin: auto;
+    padding: 28px;
+
+    background: var(--white);
+    color: var(--text);
+
+    border: 1px solid var(--border);
+    border-radius: 18px;
+
+    box-shadow: 0 20px 60px rgba(15, 35, 60, 0.25);
+
+    overflow-y: auto;
+}
+
+.delete-modal::backdrop {
+    background: rgba(15, 35, 60, 0.65);
+
+    backdrop-filter: blur(4px);
+}
+
+.modal-icon {
+    width: 48px;
+    height: 48px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #fee2e2;
+    color: var(--danger);
+
+    border-radius: 50%;
+
+    font-size: 25px;
+    font-weight: 700;
+
+    margin-bottom: 18px;
+}
+
+.delete-modal h2 {
+    color: var(--text);
+
+    font-size: 23px;
+
+    margin-bottom: 12px;
+}
+
+.delete-modal>p {
+    color: var(--muted);
+
+    font-size: 14px;
+    line-height: 1.7;
+
+    margin-bottom: 22px;
+}
+
+.modal-actions {
+    display: flex;
+    justify-content: flex-end;
+
+    gap: 10px;
+
+    margin-top: 20px;
+}
+
+
+/* ========================================
+   MENSAGENS
+======================================== */
+
+.erro {
+    color: var(--danger);
+    background: #fef2f2;
+
+    border: 1px solid #fecaca;
+    border-radius: 8px;
+
+    padding: 12px;
+    margin-bottom: 15px;
+
+    font-size: 13px;
+    line-height: 1.7;
+
+    white-space: pre-line;
+}
+
+.sucesso {
+    color: var(--success);
+    background: #f0fdf4;
+
+    border: 1px solid #bbf7d0;
+    border-radius: 8px;
+
+    padding: 12px;
+    margin-top: 15px;
+
+    font-size: 13px;
+}
+
+.erro:empty,
+.sucesso:empty {
+    display: none;
+}
+
+
+/* ========================================
+   RODAPÉ
+======================================== */
+
+.page-footer {
+    text-align: center;
+
+    padding: 20px;
+
+    color: var(--muted);
+
+    font-size: 12px;
+}
+
+
+/* ACESSIBILIDADE */
+
+button:focus-visible,
+a:focus-visible {
+    outline: 3px solid var(--secondary);
+    outline-offset: 3px;
+}
+
+
+/* ========================================
+   TABLETS
+======================================== */
+
+@media (max-width: 900px) {
+
+    .profile-layout {
+        grid-template-columns: 220px minmax(0, 1fr);
+    }
+
+    .nav-links {
+        gap: 18px;
+    }
+
+}
+
+
+/* ========================================
+   TELEMÓVEIS
+======================================== */
+
+@media (max-width: 650px) {
+
+    .hair {
+        flex-wrap: wrap;
+
+        gap: 10px;
+        padding: 10px 15px;
+    }
+
+    .brand img {
+        width: 120px;
+        height: 45px;
+    }
+
+    .nav-links {
+        order: 3;
+
+        width: 100%;
+
+        justify-content: center;
+        gap: 20px;
+
+        padding: 10px 0;
+    }
+
+    .nav-links a {
+        font-size: 13px;
+    }
+
+    .content-div {
+        padding: 20px 15px;
+        gap: 18px;
+    }
+
+    .page-heading h1 {
+        font-size: 27px;
+    }
+
+    .profile-layout,
+    .details-grid,
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .profile-summary,
+    .profile-details,
+    .security-section,
+    .divUpdateprofile {
+        padding: 20px;
+    }
+
+    .danger-zone {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .form-actions,
+    .modal-actions {
+        flex-direction: column;
+    }
+
+    .form-actions button,
+    .modal-actions button {
+        width: 100%;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    * {
+        transition: none !important;
+        animation: none !important;
+    }
+
+}

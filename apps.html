@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FlatFinder | Apartamentos</title>
+
+    <link rel="stylesheet" href="Style.css/geral.css">
+    <link rel="stylesheet" href="Style.css/apps.css">
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+
+    <nav class="hair">
+
+        <a href="Home.html" class="brand">
+            <img src="fonts/logotipo.png" alt="FlatFinder">
+        </a>
+
+        <div class="nav-links">
+
+            <a href="Home.html" class="nav-link">
+                Início
+            </a>
+
+            <a href="apps.html" class="nav-link active">
+                Apartamentos
+            </a>
+
+        </div>
+
+        <div class="right">
+
+            <div id="userName"></div>
+
+            <a href="upddateprofile.html" class="nav-link">
+                Perfil
+            </a>
+
+            <button class="Logout" onclick="TerminarSessão()">
+                Sair
+            </button>
+
+        </div>
+
+    </nav>
+
+
+    <!-- APRESENTAÇÃO DA PÁGINA -->
+
+    <section class="page-banner">
+
+        <span>ENCONTRA O TEU PRÓXIMO LAR</span>
+
+        <h1>Explora os nossos apartamentos</h1>
+
+        <p>
+            Descobre imóveis para comprar ou arrendar
+            e encontra a opção ideal para ti.
+        </p>
+
+    </section>
+
+
+    <!-- CONTEÚDO PRINCIPAL -->
+
+    <main class="boss-div">
+
+        <!-- FILTROS -->
+
+        <aside class="tabelike">
+
+            <div class="filter-header">
+
+                <h2>Filtros de pesquisa</h2>
+
+                <p>Personaliza a tua pesquisa.</p>
+
+            </div>
+
+            <label for="fzona">Localização</label>
+
+            <input type="text" id="fzona" placeholder="Ex.: Lisboa">
+
+
+            <label for="categoria">Tipologia</label>
+
+            <select id="categoria">
+
+                <option value="">Todas as tipologias</option>
+                <option>T0</option>
+                <option>T1</option>
+                <option>T2</option>
+                <option>T3</option>
+
+            </select>
+
+
+            <label for="fpreco">Preço máximo (€)</label>
+
+            <input id="fpreco" type="number" min="0" placeholder="Ex.: 1500">
+
+
+            <label for="Tcomercio">Tipo de negócio</label>
+
+            <select id="Tcomercio">
+
+                <option value="">Todos</option>
+                <option>Arrendar</option>
+                <option>Vender</option>
+
+            </select>
+
+
+            <div class="filter-actions">
+
+                <button class="search-btn" type="button" onclick="filtrar()">
+
+                    Pesquisar
+
+                </button>
+
+                <button class="reset-btn" type="button" onclick="limparFiltros()">
+
+                    Limpar filtros
+
+                </button>
+
+            </div>
+
+        </aside>
+
+
+        <!-- LISTAGEM DE APARTAMENTOS -->
+
+        <section class="therest">
+
+            <div class="listing-header">
+
+                <div>
+
+                    <span class="section-label">
+                        EXPLORAR IMÓVEIS
+                    </span>
+
+                    <h2>Apartamentos disponíveis</h2>
+
+                    <p>
+                        Encontra um imóvel à tua medida.
+                    </p>
+
+                </div>
+
+                <a href="Home.html" class="publish-btn">
+                    + Publicar anúncio
+                </a>
+
+            </div>
+
+            <div class="showApps" id="showApps"></div>
+
+        </section>
+
+    </main>
+
+
+    <!-- RODAPÉ -->
+
+    <footer class="footer">
+
+        <p>© 2026 LarMatch — Projeto de formação</p>
+
+        <p>Desenvolvido com HTML, CSS e JavaScript.</p>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="data.js"></script>
+    <script src="login.js"></script>
+    <script src="Home.js"></script>
+
+</body>
+
+</html>

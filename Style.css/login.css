@@ -1,0 +1,697 @@
+/* ========================================
+   IDENTIDADE VISUAL
+======================================== */
+
+:root {
+    --primary: #173b63;
+    --secondary: #397fc1;
+    --dark: #0f233c;
+    --background: #f3f6fa;
+    --white: #ffffff;
+    --text: #1e293b;
+    --muted: #64748b;
+    --border: #e2e8f0;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: var(--white);
+    color: var(--text);
+}
+
+button,
+input {
+    font: inherit;
+}
+
+a {
+    text-decoration: none;
+}
+
+button {
+    cursor: pointer;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+
+/* ========================================
+   CONTAINER PRINCIPAL
+======================================== */
+
+.Login-container {
+    display: grid;
+    grid-template-columns: 1.1fr 1fr;
+    min-height: 100vh;
+}
+
+
+/* ========================================
+   BANNER LATERAL
+======================================== */
+
+.login-banner {
+    position: relative;
+
+    background-image:
+        linear-gradient(180deg,
+            rgba(15, 35, 60, 0.35),
+            rgba(15, 35, 60, 0.95)),
+        url("../fonts/home-background.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+
+    padding: 60px;
+
+    color: var(--white);
+}
+
+.banner-content {
+    max-width: 600px;
+    margin-bottom: 60px;
+}
+
+.banner-label {
+    display: inline-block;
+
+    color: #b7d7fa;
+
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+
+    margin-bottom: 20px;
+}
+
+.banner-content h1 {
+    font-size: clamp(36px, 4vw, 60px);
+    font-weight: 700;
+    line-height: 1.15;
+
+    margin-bottom: 25px;
+}
+
+.banner-content p {
+    color: #e2e8f0;
+
+    font-size: 17px;
+    line-height: 1.8;
+
+    max-width: 480px;
+}
+
+
+/* CARACTERÍSTICAS */
+
+.banner-features {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+
+    margin-top: 30px;
+}
+
+.banner-features span {
+    font-size: 15px;
+    color: #f1f5f9;
+}
+
+
+/* RODAPÉ DO BANNER */
+
+.banner-footer {
+    color: #cbd5e1;
+
+    font-size: 12px;
+
+    padding-top: 20px;
+
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+
+/* ========================================
+   ÁREA DE LOGIN
+======================================== */
+
+.login-area {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: var(--white);
+
+    padding: 50px;
+}
+
+.login-box {
+    width: 100%;
+    max-width: 420px;
+}
+
+
+/* ========================================
+   TAMANHO DO LOGÓTIPO
+======================================== */
+
+.logotipo {
+    margin-bottom: 10px;
+}
+
+.logotipo img {
+    display: block;
+    width: 280px;
+    height: 120px;
+    max-width: 100%;
+    object-fit: contain;
+    object-position: left center;
+}
+
+
+/* ========================================
+   TÍTULOS
+======================================== */
+
+.welcome-label {
+    display: block;
+
+    color: var(--secondary);
+
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+
+    margin-bottom: 12px;
+}
+
+.login-box h2 {
+    color: var(--primary);
+
+    font-size: 36px;
+    font-weight: 700;
+
+    margin-bottom: 12px;
+}
+
+.login-description {
+    color: var(--muted);
+
+    font-size: 14px;
+    line-height: 1.7;
+
+    margin-bottom: 35px;
+}
+
+
+/* ========================================
+   CAMPOS DO FORMULÁRIO
+======================================== */
+
+.input-gruop {
+    margin-bottom: 22px;
+}
+
+.input-gruop label {
+    display: block;
+
+    color: var(--text);
+
+    font-size: 14px;
+    font-weight: 600;
+
+    margin-bottom: 9px;
+}
+
+.input-gruop input {
+    width: 100%;
+    min-height: 52px;
+
+    padding: 14px 16px;
+
+    background: #f8fafc;
+    color: var(--text);
+
+    border: 1px solid var(--border);
+    border-radius: 10px;
+
+    outline: none;
+
+    font-size: 14px;
+
+    transition: 0.2s ease;
+}
+
+.input-gruop input::placeholder {
+    color: #64748b;
+}
+
+.input-gruop input:focus {
+    background: var(--white);
+
+    border-color: var(--secondary);
+
+    box-shadow:
+        0 0 0 4px rgba(57, 127, 193, 0.12);
+}
+
+
+/* ========================================
+   BOTÃO INICIAR SESSÃO
+======================================== */
+
+.login-btn {
+    width: 100%;
+    min-height: 52px;
+
+    margin-top: 8px;
+    padding: 14px;
+
+    background: var(--primary);
+    color: var(--white);
+
+    border: none;
+    border-radius: 10px;
+
+    font-size: 15px;
+    font-weight: 600;
+
+    transition: 0.2s ease;
+}
+
+.login-btn:hover {
+    background: var(--dark);
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 6px 15px rgba(23, 59, 99, 0.18);
+}
+
+
+/* ========================================
+   SEPARADOR
+======================================== */
+
+.separator {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    margin: 28px 0;
+}
+
+.separator::before,
+.separator::after {
+    content: "";
+
+    flex: 1;
+    height: 1px;
+
+    background: var(--border);
+}
+
+.separator span {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+
+/* ========================================
+   CRIAR CONTA
+======================================== */
+
+.signup-text {
+    text-align: center;
+
+    color: var(--muted);
+
+    font-size: 14px;
+
+    margin-bottom: 15px;
+}
+
+.register-btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 100%;
+    min-height: 50px;
+
+    padding: 13px;
+
+    background: var(--white);
+    color: var(--primary);
+
+    border: 1px solid var(--primary);
+    border-radius: 10px;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    transition: 0.2s ease;
+}
+
+.register-btn:hover {
+    background: #edf4fc;
+
+    transform: translateY(-2px);
+}
+
+
+/* ========================================
+   RODAPÉ DO LOGIN
+======================================== */
+
+.login-footer {
+    margin-top: 40px;
+    padding-top: 20px;
+
+    border-top: 1px solid var(--border);
+
+    text-align: center;
+}
+
+.login-footer p {
+    color: var(--muted);
+
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+
+/* ========================================
+   ACESSIBILIDADE
+======================================== */
+
+button:focus-visible,
+a:focus-visible {
+    outline: 3px solid var(--secondary);
+    outline-offset: 4px;
+}
+
+
+/* ========================================
+   TABLETS
+======================================== */
+
+@media (max-width: 1024px) {
+
+    .login-banner {
+        padding: 35px;
+    }
+
+    .login-area {
+        padding: 35px;
+    }
+
+    .banner-content h1 {
+        font-size: 40px;
+    }
+
+    .banner-content p {
+        font-size: 15px;
+    }
+
+}
+
+
+/* ========================================
+   ECRÃS PEQUENOS
+======================================== */
+
+@media (max-width: 768px) {
+
+    .Login-container {
+        grid-template-columns: 1fr;
+    }
+
+    .login-banner {
+        display: none;
+    }
+
+    .login-area {
+        min-height: 100vh;
+
+        padding: 35px 20px;
+
+        background: var(--background);
+    }
+
+    .login-box {
+        background: var(--white);
+
+        padding: 35px 25px;
+
+        border: 1px solid var(--border);
+        border-radius: 20px;
+
+        box-shadow:
+            0 10px 30px rgba(15, 35, 60, 0.08);
+    }
+
+    .logotipo img {
+        width: 160px;
+        height: 70px;
+    }
+
+    .login-box h2 {
+        font-size: 30px;
+    }
+
+}
+
+
+/* ========================================
+   TELEMÓVEIS
+======================================== */
+
+@media (max-width: 480px) {
+
+    .login-area {
+        padding: 15px;
+    }
+
+    .login-box {
+        padding: 25px 20px;
+    }
+
+    .logotipo {
+        margin-bottom: 25px;
+    }
+
+    .login-box h2 {
+        font-size: 28px;
+    }
+
+    .login-description {
+        font-size: 13px;
+    }
+
+    .welcome-label {
+        font-size: 10px;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    * {
+        transition: none !important;
+        animation: none !important;
+    }
+
+}
+
+/* ========================================
+   LOGIN — AJUSTE AO ECRÃ INTEIRO
+======================================== */
+
+html,
+body {
+    width: 100%;
+    min-height: 100%;
+    margin: 0;
+}
+
+.Login-container {
+    min-height: 100vh;
+    min-height: 100dvh;
+}
+
+.login-banner {
+    padding: 35px 45px;
+}
+
+.banner-content {
+    margin-bottom: 30px;
+}
+
+.banner-content h1 {
+    font-size: clamp(32px, 4vw, 48px);
+    margin-bottom: 15px;
+}
+
+.banner-content p {
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.banner-features {
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.login-area {
+    padding: 20px 40px;
+}
+
+.login-box {
+    max-width: 400px;
+}
+
+.logotipo {
+    margin-bottom: 15px;
+}
+
+.logotipo img {
+    width: 160px;
+    height: 65px;
+}
+
+.welcome-label {
+    margin-bottom: 8px;
+}
+
+.login-box h2 {
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+.login-description {
+    margin-bottom: 20px;
+}
+
+.input-gruop {
+    margin-bottom: 15px;
+}
+
+.input-gruop label {
+    margin-bottom: 6px;
+}
+
+.input-gruop input {
+    min-height: 45px;
+    padding: 10px 14px;
+}
+
+.login-btn {
+    min-height: 45px;
+    margin-top: 5px;
+}
+
+.separator {
+    margin: 15px 0;
+}
+
+.signup-text {
+    margin-bottom: 10px;
+}
+
+.register-btn {
+    min-height: 45px;
+}
+
+.login-footer {
+    margin-top: 20px;
+    padding-top: 12px;
+}
+
+/* ECRÃS COM MENOR ALTURA */
+
+@media (min-width: 769px) and (max-height: 750px) {
+
+    .login-area {
+        padding: 15px 30px;
+    }
+
+    .logotipo img {
+        height: 45px;
+    }
+
+    .login-box h2 {
+        font-size: 26px;
+    }
+
+    .login-description {
+        margin-bottom: 15px;
+    }
+
+    .input-gruop {
+        margin-bottom: 10px;
+    }
+
+    .login-footer {
+        margin-top: 12px;
+    }
+}
+
+/* TELEMÓVEIS */
+
+@media (max-width: 768px) {
+
+    .Login-container {
+        grid-template-columns: 1fr;
+    }
+
+    .login-banner {
+        display: none;
+    }
+
+    .login-area {
+        min-height: 100dvh;
+        padding: 15px;
+    }
+
+    .login-box {
+        padding: 25px 20px;
+    }
+}
+
+
+/* PORTÁTEIS COM ECRÃS MAIS PEQUENOS */
+
+@media (min-width: 769px) and (max-height: 750px) {
+
+    .logotipo img {
+        width: 250px;
+        height: 95px;
+    }
+
+}
+
+/* TELEMÓVEIS */
+
+@media (max-width: 768px) {
+
+    .logotipo img {
+        width: 220px;
+        height: 90px;
+    }
+
+}

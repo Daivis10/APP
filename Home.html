@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Encontra, publica e guarda os teus apartamentos favoritos.">
+
+    <title>FlatFinder | Encontra o teu próximo lar</title>
+
+    <link rel="stylesheet" href="Style.css/geral.css">
+    <link rel="stylesheet" href="Style.css/Home.css">
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+
+    <nav class="hair">
+
+        <a href="Home.html" class="brand">
+            <img src="fonts/logotipo.png" alt="FlatFinder">
+        </a>
+
+        <div class="nav-links">
+
+            <a href="Home.html" class="nav-link active">
+                Início
+            </a>
+
+            <a href="apps.html" class="nav-link App">
+                Apartamentos
+            </a>
+
+        </div>
+
+        <div class="right">
+
+            <div id="userName"></div>
+
+            <a href="upddateprofile.html"
+                class="profile nav-link">
+                Perfil
+            </a>
+
+            <button class="Logout"
+                onclick="TerminarSessão()">
+                Sair
+            </button>
+
+        </div>
+
+    </nav>
+
+
+    <!-- CONTEÚDO PRINCIPAL -->
+
+    <main class="content-div">
+
+        <!-- FORMULÁRIO -->
+
+        <aside class="menu" id="menu" hidden>
+
+            <h2 id="formTitle">
+                Adicionar Apartamento
+            </h2>
+
+            <p class="form-description">
+                Preenche os dados do imóvel.
+            </p>
+
+            <form id="flatForm">
+
+                <label for="city">Cidade</label>
+                <input type="text"
+                    id="city"
+                    placeholder="Ex.: Lisboa"
+                    required>
+
+                <label for="streetName">Rua</label>
+                <input type="text"
+                    id="streetName"
+                    placeholder="Nome da rua"
+                    required>
+
+                <label for="streetNumber">Número da porta</label>
+                <input type="number"
+                    id="streetNumber"
+                    placeholder="Ex.: 25"
+                    required>
+
+                <label for="areaSize">Área do imóvel (m²)</label>
+                <input type="number"
+                    id="areaSize"
+                    placeholder="Ex.: 85"
+                    required>
+
+                <label class="checkbox-label">
+                    <input type="checkbox" id="hasAC">
+                    Ar condicionado
+                </label>
+
+                <label for="fcategori">Tipologia</label>
+                <select id="fcategori">
+                    <option value="">Selecionar tipologia</option>
+                    <option>T0</option>
+                    <option>T1</option>
+                    <option>T2</option>
+                    <option>T3</option>
+                </select>
+
+                <label for="Comercio">Tipo de negócio</label>
+                <select id="Comercio">
+                    <option value="">Selecionar opção</option>
+                    <option>Vender</option>
+                    <option>Arrendar</option>
+                </select>
+
+                <label for="yearBuilt">Ano de construção</label>
+                <input type="number"
+                    id="yearBuilt"
+                    placeholder="Ex.: 2020"
+                    required>
+
+                <label for="rentPrice">Preço (€)</label>
+                <input type="number"
+                    id="rentPrice"
+                    placeholder="Ex.: 850"
+                    required>
+
+                <label for="dataAvailable">
+                    Data de disponibilidade
+                </label>
+
+                <input type="date"
+                    id="dataAvailable"
+                    required>
+
+                <label for="Telefone">Contacto telefónico</label>
+                <input type="tel"
+                    id="Telefone"
+                    placeholder="Ex.: 912 345 678"
+                    required>
+
+                <button type="button"
+                    id="btnAdicionar"
+                    onclick="addApartamento()">
+
+                    Adicionar
+
+                </button>
+
+            </form>
+
+        </aside>
+
+
+        <!-- ÁREA PRINCIPAL -->
+
+        <section class="therest">
+
+            <!-- BANNER -->
+
+            <div class="divimagem">
+
+                <div class="hero-content">
+
+                    <span class="hero-label">
+                        O TEU PRÓXIMO LAR COMEÇA AQUI
+                    </span>
+
+                    <h1>
+                        Encontra o teu<br>
+                        apartamento ideal.
+                    </h1>
+
+                    <p>
+                        Descobre novas oportunidades para comprar
+                        ou arrendar. Encontra um lugar para chamar
+                        casa.
+                    </p>
+
+                    <div class="hero-buttons">
+
+                        <a href="apps.html"
+                            class="btn-primary">
+
+                            Ver apartamentos
+
+                        </a>
+
+                        <button class="showmenu btn-outline"
+                            id="showMyDiv"
+                            type="button">
+
+                            + Publicar anúncio
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- FAVORITOS -->
+
+            <section class="addroom">
+
+                <div class="section-header">
+
+                    <div>
+
+                        <span class="section-label">
+                            A MINHA ÁREA
+                        </span>
+
+                        <h2>Os meus favoritos</h2>
+
+                        <p>
+                            Consulta os apartamentos que guardaste.
+                        </p>
+
+                    </div>
+
+                    <button onclick="mostrarTabelaMeusLikes()">
+                        ♡ Ver favoritos
+                    </button>
+
+                </div>
+
+                <div id="tabelaLikes"></div>
+
+            </section>
+
+        </section>
+
+    </main>
+
+
+    <!-- RODAPÉ -->
+
+    <footer class="footer">
+
+        <p>
+            © 2026 LarMatch — Projeto de formação
+        </p>
+
+        <p>
+            Desenvolvido com HTML, CSS e JavaScript.
+        </p>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="data.js"></script>
+    <script src="login.js"></script>
+    <script src="Home.js"></script>
+
+</body>
+
+</html>

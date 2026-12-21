@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FlatFinder | Iniciar sessão</title>
+
+    <link rel="stylesheet" href="Style.css/login.css">
+</head>
+
+<body>
+
+    <main class="Login-container">
+
+        <!-- LADO ESQUERDO -->
+
+        <section class="login-banner">
+
+            <div class="banner-content">
+
+                <span class="banner-label">
+                    O TEU PRÓXIMO LAR COMEÇA AQUI
+                </span>
+
+                <h1>
+                    Um novo lar.<br>
+                    Um novo começo.
+                </h1>
+
+                <p>
+                    Encontra, publica e guarda os teus
+                    apartamentos favoritos numa única plataforma.
+                </p>
+
+                <div class="banner-features">
+
+                    <span>✓ Comprar e arrendar imóveis</span>
+
+                    <span>✓ Publicar os teus apartamentos</span>
+
+                    <span>✓ Guardar os teus favoritos</span>
+
+                </div>
+
+            </div>
+
+            <div class="banner-footer">
+                © 2026 LarMatch — Projeto de formação
+            </div>
+
+        </section>
+
+
+        <!-- LADO DIREITO -->
+
+        <section class="login-area">
+
+            <div class="login-box">
+
+                <div class="logotipo">
+
+                    <img src="fonts/logotipo.png" alt="FlatFinder">
+
+                </div>
+
+                <span class="welcome-label">
+                    BEM-VINDO AO FLATFINDER
+                </span>
+
+                <h2>Iniciar sessão</h2>
+
+                <p class="login-description">
+                    Introduz os teus dados para aceder à tua conta.
+                </p>
+
+                <form onsubmit="event.preventDefault(); login();">
+
+                    <div class="input-gruop">
+
+                        <label for="email">
+                            Endereço de email
+                        </label>
+
+                        <input type="email" id="email" placeholder="exemplo@email.com" autocomplete="email" required>
+
+                    </div>
+
+                    <div class="input-gruop">
+
+                        <label for="password">
+                            Palavra-passe
+                        </label>
+
+                        <input type="password" id="password" placeholder="Introduz a tua palavra-passe"
+                            autocomplete="current-password" required>
+
+                    </div>
+
+                    <button type="submit" class="login-btn">
+
+                        Iniciar sessão →
+
+                    </button>
+
+                </form>
+
+                <div class="separator">
+                    <span>ou</span>
+                </div>
+
+                <p class="signup-text">
+                    Ainda não tens uma conta?
+                </p>
+
+                <a href="registo.html" class="register-btn">
+                    Criar uma conta
+                </a>
+
+                <div class="login-footer">
+
+                    <p>Projeto académico de desenvolvimento web.</p>
+
+                    <p>HTML · CSS · JavaScript</p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="data.js"></script>
+    <script src="login.js"></script>
+
+</body>
+
+</html>

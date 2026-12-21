@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FlatFinder | Criar conta</title>
+
+    <link rel="stylesheet" href="Style.css/registo.css">
+</head>
+
+<body>
+
+    <main class="register-container">
+
+        <!-- BANNER LATERAL -->
+
+        <section class="register-banner">
+
+            <div class="banner-content">
+
+                <span class="banner-label">
+                    FAZ PARTE DA NOSSA COMUNIDADE
+                </span>
+
+                <h1>
+                    O teu próximo lar<br>
+                    começa aqui.
+                </h1>
+
+                <p>
+                    Cria a tua conta e descobre novas
+                    oportunidades para comprar ou arrendar
+                    o apartamento ideal.
+                </p>
+
+                <div class="banner-features">
+
+                    <span>✓ Explora novos apartamentos</span>
+
+                    <span>✓ Publica os teus imóveis</span>
+
+                    <span>✓ Guarda os teus favoritos</span>
+
+                </div>
+
+            </div>
+
+            <div class="banner-footer">
+                © 2026 LarMatch — Projeto de formação
+            </div>
+
+        </section>
+
+
+        <!-- ÁREA DE REGISTO -->
+
+        <section class="registe-content">
+
+            <div class="registo-box">
+
+                <div class="welcome">
+
+                    <img src="fonts/logotipo.png" alt="FlatFinder">
+
+                </div>
+
+                <span class="welcome-label">
+                    COMEÇA AGORA
+                </span>
+
+                <h2>Criar conta</h2>
+
+                <p class="register-description">
+                    Preenche os teus dados para começar.
+                </p>
+
+
+                <!-- FORMULÁRIO -->
+
+                <form id="formCadastro">
+
+                    <div class="erro" id="erro" role="alert">
+                    </div>
+
+
+                    <!-- NOME E APELIDO -->
+
+                    <div class="form-row">
+
+                        <div class="input-group">
+
+                            <label for="primeiroNome">
+                                Primeiro nome
+                            </label>
+
+                            <input type="text" id="primeiroNome" placeholder="Primeiro nome" autocomplete="given-name"
+                                required>
+
+                        </div>
+
+                        <div class="input-group">
+
+                            <label for="ultimoNome">
+                                Último nome
+                            </label>
+
+                            <input type="text" id="ultimoNome" placeholder="Último nome" autocomplete="family-name"
+                                required>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- EMAIL -->
+
+                    <div class="input-group">
+
+                        <label for="email">
+                            Endereço de email
+                        </label>
+
+                        <input type="email" id="email" placeholder="exemplo@email.com" autocomplete="email" required>
+
+                    </div>
+
+
+                    <!-- DATA DE NASCIMENTO -->
+
+                    <div class="input-group">
+
+                        <label for="dataNascimento">
+                            Data de nascimento
+                        </label>
+
+                        <input type="date" id="dataNascimento" autocomplete="bday" required>
+
+                    </div>
+
+
+                    <!-- PALAVRA-PASSE -->
+
+                    <div class="form-row">
+
+                        <div class="input-group">
+
+                            <label for="password">
+                                Palavra-passe
+                            </label>
+
+                            <input type="password" id="password" placeholder="Palavra-passe" autocomplete="new-password"
+                                required>
+
+                        </div>
+
+                        <div class="input-group">
+
+                            <label for="confirmpassword">
+                                Confirmar palavra-passe
+                            </label>
+
+                            <input type="password" id="confirmpassword" placeholder="Confirmar"
+                                autocomplete="new-password" required>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- REQUISITOS DA PALAVRA-PASSE -->
+
+                    <p class="password-info">
+
+                        Mínimo de 6 caracteres, uma letra,
+                        um número e um carácter especial.
+
+                    </p>
+
+
+                    <!-- TERMOS E CONDIÇÕES -->
+
+                    <label class="terms">
+
+                        <input type="checkbox" id="politica">
+
+                        <span>
+                            Aceito os termos e condições.
+                        </span>
+
+                    </label>
+
+
+                    <!-- BOTÃO DE REGISTO -->
+
+                    <button type="submit" class="register-btn">
+
+                        Criar conta →
+
+                    </button>
+
+                </form>
+
+
+                <!-- MENSAGEM DE SUCESSO -->
+
+                <div class="sucesso" id="sucesso" role="status">
+                </div>
+
+
+                <!-- LINK PARA LOGIN -->
+
+                <div class="login-link">
+
+                    <p>
+                        Já tens uma conta?
+
+                        <a href="login.html">
+                            Iniciar sessão
+                        </a>
+                    </p>
+
+                </div>
+
+
+                <!-- RODAPÉ -->
+
+                <footer class="register-footer">
+
+                    <p>
+                        Projeto académico de desenvolvimento web.
+                    </p>
+
+                    <p>HTML · CSS · JavaScript</p>
+
+                </footer>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="data.js"></script>
+    <script src="registo.js"></script>
+
+</body>
+
+</html>

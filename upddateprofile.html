@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FlatFinder | O meu perfil</title>
+
+    <link rel="stylesheet" href="Style.css/geral.css">
+    <link rel="stylesheet" href="Style.css/upddateprofile.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <nav class="hair">
+
+        <a href="Home.html" class="brand">
+            <img src="fonts/logotipo.png" alt="FlatFinder">
+        </a>
+
+        <div class="nav-links">
+
+            <a href="Home.html">Início</a>
+
+            <a href="apps.html">Apartamentos</a>
+
+            <a href="upddateprofile.html" class="active">
+                Perfil
+            </a>
+
+        </div>
+
+        <button class="Logout" onclick="TerminarSessão()">
+            Sair
+        </button>
+
+    </nav>
+
+
+    <!-- CONTEÚDO PRINCIPAL -->
+
+    <main class="content-div">
+
+        <div class="page-heading">
+
+            <span class="page-label">A MINHA CONTA</span>
+
+            <h1>O meu perfil</h1>
+
+            <p>
+                Gere os teus dados pessoais e as
+                definições da tua conta.
+            </p>
+
+        </div>
+
+
+        <!-- INFORMAÇÕES DO UTILIZADOR -->
+
+        <section class="divProfile">
+
+            <div id="Profile"></div>
+
+        </section>
+
+
+        <!-- FORMULÁRIO DE EDIÇÃO -->
+
+        <section class="divUpdateprofile" hidden>
+
+            <div class="update-box">
+
+                <div class="section-heading">
+
+                    <h2>Editar perfil</h2>
+
+                    <p>Atualiza as tuas informações pessoais.</p>
+
+                </div>
+
+                <form id="formUpdate">
+
+                    <div class="erro" id="erro" role="alert"></div>
+
+                    <div class="form-grid">
+
+                        <div class="input-group">
+
+                            <label for="primeiroNome">
+                                Primeiro nome
+                            </label>
+
+                            <input type="text" id="primeiroNome" autocomplete="given-name" required>
+
+                        </div>
+
+                        <div class="input-group">
+
+                            <label for="ultimoNome">
+                                Último nome
+                            </label>
+
+                            <input type="text" id="ultimoNome" autocomplete="family-name" required>
+
+                        </div>
+
+                        <div class="input-group">
+
+                            <label for="email">
+                                Endereço de email
+                            </label>
+
+                            <input type="email" id="email" autocomplete="email" required>
+
+                        </div>
+
+                        <div class="input-group">
+
+                            <label for="dataNascimento">
+                                Data de nascimento
+                            </label>
+
+                            <input type="date" id="dataNascimento" required>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="password-section">
+
+                        <h3>Alterar palavra-passe</h3>
+
+                        <p>
+                            Deixa estes campos vazios caso não
+                            pretendas alterar a palavra-passe.
+                        </p>
+
+                        <div class="form-grid">
+
+                            <div class="input-group">
+
+                                <label for="password">
+                                    Nova palavra-passe
+                                </label>
+
+                                <input type="password" id="password" autocomplete="new-password"
+                                    placeholder="Nova palavra-passe">
+
+                            </div>
+
+                            <div class="input-group">
+
+                                <label for="confirmpassword">
+                                    Confirmar palavra-passe
+                                </label>
+
+                                <input type="password" id="confirmpassword" autocomplete="new-password"
+                                    placeholder="Confirmar">
+
+                            </div>
+
+                        </div>
+
+                        <p class="password-info">
+                            Mínimo de 6 caracteres, uma letra,
+                            um número e um carácter especial.
+                        </p>
+
+                    </div>
+
+
+                    <div class="input-group">
+
+                        <label for="currentPassword">
+                            Palavra-passe atual
+                        </label>
+
+                        <input type="password" id="currentPassword" autocomplete="current-password"
+                            placeholder="Confirma a tua identidade" required>
+
+                    </div>
+
+
+                    <div class="form-actions">
+
+                        <button type="button" class="btn-secondary" id="cancelarEdicao">
+
+                            Cancelar
+
+                        </button>
+
+                        <button type="submit" class="btn-primary">
+
+                            Guardar alterações
+
+                        </button>
+
+                    </div>
+
+                </form>
+
+                <div class="sucesso" id="sucesso" role="status">
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SEGURANÇA DA CONTA -->
+
+        <section class="security-section">
+
+            <div class="section-heading">
+
+                <h2>Segurança da conta</h2>
+
+                <p>Gere as opções relacionadas com a tua conta.</p>
+
+            </div>
+
+            <div class="danger-zone">
+
+                <div class="danger-info">
+
+                    <h3>Eliminar conta</h3>
+
+                    <p>
+                        Elimina permanentemente a tua conta,
+                        os teus apartamentos e os teus favoritos.
+                        Esta ação não pode ser anulada.
+                    </p>
+
+                </div>
+
+                <button type="button" class="btn-danger" id="abrirEliminarConta">
+
+                    Eliminar conta
+
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- MODAL ELIMINAR CONTA -->
+
+    <dialog id="deleteModal" class="delete-modal">
+
+        <div class="modal-icon">!</div>
+
+        <h2>Eliminar a tua conta?</h2>
+
+        <p>
+            Todos os teus dados, apartamentos e favoritos
+            serão eliminados permanentemente.
+        </p>
+
+        <form id="formDelete">
+
+            <div class="erro" id="deleteError" role="alert">
+            </div>
+
+            <div class="input-group">
+
+                <label for="deletePassword">
+                    Confirma a tua palavra-passe
+                </label>
+
+                <input type="password" id="deletePassword" autocomplete="current-password"
+                    placeholder="Palavra-passe atual" required>
+
+            </div>
+
+            <div class="modal-actions">
+
+                <button type="button" id="cancelarEliminar" class="btn-secondary">
+
+                    Cancelar
+
+                </button>
+
+                <button type="submit" class="btn-danger-solid">
+
+                    Eliminar definitivamente
+
+                </button>
+
+            </div>
+
+        </form>
+
+    </dialog>
+
+
+    <!-- RODAPÉ -->
+
+    <footer class="page-footer">
+
+        © 2026 LarMatch — Projeto de formação
+
+    </footer>
+
+
+    <script src="data.js"></script>
+    <script src="login.js"></script>
+    <script src="upddateprofile.js"></script>
+
+</body>
+
+</html>
